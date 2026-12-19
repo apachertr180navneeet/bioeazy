@@ -1,0 +1,51 @@
+Options -Indexes
+RewriteEngine On
+
+# Redirect /index.php to clean root /
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.php[\s?] [NC]
+RewriteRule ^(.*)index\.php$ /$1 [R=301,L]
+
+# Do not rewrite existing files, directories, or asset folders
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^(assets|css|js|data|scripts|includes)/ - [L]
+
+# Clean routes for all 17 pages (supports both /page and /page.html)
+RewriteRule ^home(\.html)?/?$ index.php [L]
+RewriteRule ^about(\.html)?/?$ about.php [L]
+RewriteRule ^courses(\.html)?/?$ courses.php [L]
+RewriteRule ^course-details(\.html)?/?$ course-details.php [L]
+RewriteRule ^study-material(\.html)?/?$ study-material.php [L]
+RewriteRule ^test-series(\.html)?/?$ test-series.php [L]
+RewriteRule ^mock-tests(\.html)?/?$ test-series.php [L]
+RewriteRule ^results(\.html)?/?$ results.php [L]
+RewriteRule ^faculty(\.html)?/?$ faculty.php [L]
+RewriteRule ^blog(\.html)?/?$ blog.php [L]
+RewriteRule ^blog-details(\.html)?/?$ blog-details.php [L]
+RewriteRule ^contact(\.html)?/?$ contact.php [L]
+RewriteRule ^login(\.html)?/?$ login.php [L]
+RewriteRule ^register(\.html)?/?$ register.php [L]
+RewriteRule ^student-dashboard(\.html)?/?$ student-dashboard.php [L]
+RewriteRule ^privacy-policy(\.html)?/?$ privacy-policy.php [L]
+RewriteRule ^terms(\.html)?/?$ terms.php [L]
+RewriteRule ^disclaimer(\.html)?/?$ disclaimer.php [L]
+RewriteRule ^pricing(\.html)?/?$ pricing.php [L]
+RewriteRule ^refund-policy(\.html)?/?$ refund-policy.php [L]
+RewriteRule ^shipping-policy(\.html)?/?$ shipping-policy.php [L]
+
+# Clean test route: /test/<testId> -> test.php?id=<testId>
+RewriteRule ^test/([a-zA-Z0-9_-]+)/?$ test.php?id=$1 [L,QSA]
+
+# Production caching & compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType application/json "access plus 1 hour"
+</IfModule>
