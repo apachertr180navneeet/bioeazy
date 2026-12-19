@@ -1,5 +1,5 @@
 <?php
-$pageTitle = $pageTitle ?? 'BioEazy — Premium 3D NEET Biology Education Platform';
+$pageTitle = $pageTitle ?? 'BioEazy — Premium NEET Biology Education Platform';
 $activePage = $activePage ?? 'home';
 ?>
 <!DOCTYPE html>

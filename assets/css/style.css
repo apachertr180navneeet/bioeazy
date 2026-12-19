@@ -1137,6 +1137,64 @@ h1, h2, h3, h4, h5, h6, .brand-name {
   }
 }
 
+/* ========================
+   GLOBAL CENTER ALIGNMENT
+======================== */
+body {
+  text-align: center;
+}
+
+.hero-3d-section .d-flex.flex-wrap,
+.section-pad .d-flex.flex-wrap.justify-content-between,
+.bio-footer .d-flex.gap-2,
+.bio-footer .d-flex.flex-wrap.gap-3,
+.filter-pills {
+  justify-content: center !important;
+}
+
+.section-pad .d-flex.flex-wrap.justify-content-between {
+  flex-direction: column;
+  align-items: center !important;
+  text-align: center;
+}
+
+.bio-card,
+.hero-stat-card,
+.test-tile,
+.bio-footer {
+  text-align: center;
+}
+
+.bio-card ul.list-unstyled li {
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.icon-tile-3d,
+.faculty-avatar,
+.section-badge,
+.hero-pill {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Keep CBT Exam Questions, Tables, and Form Inputs left-aligned for readability */
+.question-panel,
+.choice-option,
+.solution-card,
+.launch-rules,
+.match-table,
+.accordion-body,
+.cmd-modal,
+form,
+input,
+select,
+textarea,
+.form-label {
+  text-align: left;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .bio-card, .btn-emerald { transition: none !important; }

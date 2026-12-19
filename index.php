@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'BioEazy — Master Biology. Crack NEET. (3D NEET Biology Platform)';
+$pageTitle = 'BioEazy — Master Biology. Crack NEET.';
 $activePage = 'home';
 include __DIR__ . '/includes/header.php';
 ?>
@@ -11,7 +11,7 @@ include __DIR__ . '/includes/header.php';
         <div class="col-lg-6">
           <div class="hero-pill mb-3 hero-animate">
             <i class="bi bi-stars" style="color:var(--bio-emerald);"></i>
-            <span>3D Interactive NEET Biology Platform</span>
+            <span>Interactive NEET Biology Platform</span>
           </div>
           <h1 class="hero-heading mb-3 hero-animate">
             Master Biology.<br><span class="text-emerald-grad">Crack NEET.</span>
@@ -30,7 +30,7 @@ include __DIR__ . '/includes/header.php';
           <div class="d-flex flex-wrap gap-4 small fw-semibold hero-animate" style="color:var(--bio-muted);">
             <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>100 NEET Mock Tests</span>
             <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>18,000+ MCQs</span>
-            <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>3D NCERT Visuals</span>
+            <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>Interactive NCERT Visuals</span>
           </div>
         </div>
 
@@ -50,15 +50,15 @@ include __DIR__ . '/includes/header.php';
         <div class="col-lg-5 reveal-item">
           <div class="bio-card p-4 text-center" style="background:linear-gradient(135deg,#F7FAF8,#D9F5E8);">
             <div class="asset-3d-stage mb-3" data-3d-model="human-cell" data-3d-label="3D Human Cell"></div>
-            <h6 class="fw-bold mb-1">Interactive 3D Cell &amp; Organelle View</h6>
-            <p class="small text-muted mb-0">Visualize NCERT structures in 3D instead of rote memorization.</p>
+            <h6 class="fw-bold mb-1">Interactive Cell &amp; Organelle View</h6>
+            <p class="small text-muted mb-0">Visualize NCERT structures clearly instead of rote memorization.</p>
           </div>
         </div>
         <div class="col-lg-7 reveal-item">
           <span class="section-badge">About BioEazy</span>
           <h2 class="fw-bold mb-3">Science-First NEET Biology Education</h2>
           <p class="text-muted mb-4">
-            Founded by Dr. Amit Tak, BioEazy combines line-by-line NCERT clarity, interactive 3D biological models, and 100 full-length NTA-pattern CBT mock tests (18,000 MCQs) so every medical aspirant builds deep conceptual mastery.
+            Founded by Dr. Amit Tak, BioEazy combines line-by-line NCERT clarity, interactive biological models, and 100 full-length NTA-pattern CBT mock tests (18,000 MCQs) so every medical aspirant builds deep conceptual mastery.
           </p>
           <div class="row g-3 mb-4">
             <div class="col-sm-4">
@@ -76,7 +76,7 @@ include __DIR__ . '/includes/header.php';
             <div class="col-sm-4">
               <div class="bio-card p-3 text-center">
                 <div class="fs-3 fw-bold" style="color:var(--bio-gold);" data-count-to="12">12</div>
-                <div class="small text-muted">3D Bio Models</div>
+                <div class="small text-muted">Biology Models</div>
               </div>
             </div>
           </div>
@@ -101,7 +101,7 @@ include __DIR__ . '/includes/header.php';
         <?php
         $homeCourses = [
           ['tag' => 'NEET UG', 'title' => 'Sankalp NEET 2027 Complete Biology', 'desc' => 'Complete Class 11 & 12 NCERT decoding + 100 CBT mock tests.', 'link' => 'course-details?course=sankalp-neet'],
-          ['tag' => 'Class 11', 'title' => 'Class 11 Foundation Biology', 'desc' => 'Master Cell Biology, Plant & Human Physiology with 3D visuals.', 'link' => 'course-details?course=class-11-foundation'],
+          ['tag' => 'Class 11', 'title' => 'Class 11 Foundation Biology', 'desc' => 'Master Cell Biology, Plant & Human Physiology with interactive visuals.', 'link' => 'course-details?course=class-11-foundation'],
           ['tag' => 'Class 12', 'title' => 'Class 12 Boards + NEET Rankers', 'desc' => 'Genetics, Biotechnology & Ecology with line-by-line PYQs.', 'link' => 'course-details?course=class-12-rankers'],
         ];
         foreach ($homeCourses as $hc): ?>
@@ -130,7 +130,7 @@ include __DIR__ . '/includes/header.php';
       <div class="row g-4 reveal-grid">
         <?php
         $features = [
-          ['icon' => 'bi-badge-3d', 'title' => '3D Scientific Models', 'desc' => 'Rotate DNA, cells, and molecules in real time to lock concepts into visual memory.'],
+          ['icon' => 'bi-diagram-3', 'title' => 'Interactive Scientific Models', 'desc' => 'Explore DNA, cells, and molecules in real time to lock concepts into visual memory.'],
           ['icon' => 'bi-journal-check', 'title' => '100 Full Mock Papers', 'desc' => '18,000 MCQs across Challenger, Progress, Master, Mega, and Analytica series.'],
           ['icon' => 'bi-graph-up-arrow', 'title' => 'Instant +4/-1 Analytics', 'desc' => 'Subject-wise accuracy breakdown and step-by-step NCERT explanations.'],
           ['icon' => 'bi-lightning-charge', 'title' => 'Zero Distractions', 'desc' => 'Clean, fast, mobile-ready CBT interface with Question Palette & timer.'],
@@ -152,9 +152,9 @@ include __DIR__ . '/includes/header.php';
   <section class="section-pad section-mint-soft" id="sec-3d-library">
     <div class="container-xl">
       <div class="text-center mb-5">
-        <span class="section-badge">3D Biology Asset Library</span>
+        <span class="section-badge">Biology Visual Library</span>
         <h2 class="fw-bold">12 Interactive Biology Concepts</h2>
-        <p class="text-muted mx-auto" style="max-width:620px;">Explore core NEET Biology structures rendered in Three.js with automatic WebGL fallback.</p>
+        <p class="text-muted mx-auto" style="max-width:620px;">Explore core NEET Biology structures with interactive scientific visuals.</p>
       </div>
       <div class="row g-4 reveal-grid">
         <?php
@@ -172,7 +172,7 @@ include __DIR__ . '/includes/header.php';
               <div class="asset-3d-stage mb-3" data-3d-model="<?= htmlspecialchars($m['id']) ?>" data-3d-label="<?= htmlspecialchars($m['name']) ?>"></div>
               <div class="d-flex justify-content-between align-items-center px-1">
                 <h6 class="fw-bold mb-0"><?= htmlspecialchars($m['name']) ?></h6>
-                <span class="badge" style="background:var(--bio-mint); color:var(--bio-deep);">3D Interactive</span>
+                <span class="badge" style="background:var(--bio-mint); color:var(--bio-deep);">Interactive</span>
               </div>
             </div>
           </div>
@@ -243,7 +243,7 @@ include __DIR__ . '/includes/header.php';
             <div id="homeTestimonialCarousel" class="carousel slide" data-bs-ride="carousel">
               <div class="carousel-inner">
                 <div class="carousel-item active">
-                  <p class="small fst-italic text-muted mb-2">"The 3D DNA visuals and 100 mock tests made Genetics and Physiology crystal clear."</p>
+                  <p class="small fst-italic text-muted mb-2">"The DNA visuals and 100 mock tests made Genetics and Physiology crystal clear."</p>
                   <strong class="small d-block">Riya Sharma</strong><span class="small text-muted">NEET Aspirant</span>
                 </div>
                 <div class="carousel-item">
@@ -265,7 +265,7 @@ include __DIR__ . '/includes/header.php';
       <span class="badge mb-3 px-3 py-2" style="background:rgba(217,245,232,0.16); color:var(--bio-mint);">Start Your Medical Journey</span>
       <h2 class="display-6 fw-bold mb-3">Ready to Score 340+ in NEET Biology?</h2>
       <p class="opacity-75 mx-auto mb-4" style="max-width:580px;">
-        Join thousands of NEET aspirants practicing 18,000 NCERT-based MCQs and interactive 3D Biology concepts.
+        Join thousands of NEET aspirants practicing 18,000 NCERT-based MCQs and interactive Biology concepts.
       </p>
       <div class="d-flex flex-wrap justify-content-center gap-3">
         <a href="register" class="btn btn-lg fw-semibold px-4" style="background:var(--bio-gold); color:#172B25;">Enroll Free Now →</a>

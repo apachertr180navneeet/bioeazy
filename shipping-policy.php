@@ -12,7 +12,7 @@ include __DIR__ . '/includes/header.php';
         <p class="mb-0"><strong>Effective Date:</strong> December 2026 · <strong>Platform:</strong> BioEazy</p>
 
         <h5 class="fw-bold mt-2">1. Digital Products Only (No Physical Shipping)</h5>
-        <p class="mb-0">BioEazy is an online EdTech platform offering digital NEET Biology courses, interactive 3D visuals, downloadable NCERT study PDFs, and online mock test series. <strong>No physical goods are shipped</strong>, and there are <strong>₹0 shipping charges</strong>.</p>
+        <p class="mb-0">BioEazy is an online EdTech platform offering digital NEET Biology courses, interactive visuals, downloadable NCERT study PDFs, and online mock test series. <strong>No physical goods are shipped</strong>, and there are <strong>₹0 shipping charges</strong>.</p>
 
         <h5 class="fw-bold mt-2">2. Delivery Timeline</h5>
         <p class="mb-0">Upon successful payment confirmation through our payment gateway, access to your enrolled course or mock test series is activated <strong>instantly (within 5–15 minutes)</strong> on your BioEazy Student Dashboard and confirmed via your registered email.</p>

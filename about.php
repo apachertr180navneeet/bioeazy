@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'About BioEazy — 3D NEET Biology Platform';
+$pageTitle = 'About BioEazy — NEET Biology Platform';
 $activePage = 'about';
 include __DIR__ . '/includes/header.php';
 ?>
@@ -9,9 +9,9 @@ include __DIR__ . '/includes/header.php';
       <div class="row align-items-center g-5">
         <div class="col-lg-7">
           <span class="section-badge">About BioEazy</span>
-          <h1 class="fw-bold mb-3">Reimagining NEET Biology with 3D Visuals &amp; Smart Testing</h1>
+          <h1 class="fw-bold mb-3">Reimagining NEET Biology with Visuals &amp; Smart Testing</h1>
           <p class="lead text-muted mb-4">
-            BioEazy was created by Dr. Amit Tak to help medical aspirants move beyond passive memorization—combining NCERT precision, interactive 3D molecular models, and 100 full-length mock tests.
+            BioEazy was created by Dr. Amit Tak to help medical aspirants move beyond passive memorization—combining NCERT precision, interactive molecular models, and 100 full-length mock tests.
           </p>
           <div class="d-flex flex-wrap gap-3">
             <a href="courses" class="btn btn-emerald">Explore Courses</a>
@@ -40,8 +40,8 @@ include __DIR__ . '/includes/header.php';
         <div class="col-md-4">
           <div class="bio-card p-4">
             <div class="icon-tile-3d mb-3"><i class="bi bi-cpu"></i></div>
-            <h5 class="fw-bold">3D Interactive Learning</h5>
-            <p class="small text-muted mb-0">WebGL Three.js models of DNA, cells, and chromosomes help students grasp complex structures faster.</p>
+            <h5 class="fw-bold">Interactive Visual Learning</h5>
+            <p class="small text-muted mb-0">Interactive models of DNA, cells, and chromosomes help students grasp complex structures faster.</p>
           </div>
         </div>
         <div class="col-md-4">

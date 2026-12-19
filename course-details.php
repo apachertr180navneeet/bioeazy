@@ -1,7 +1,7 @@
 <?php
 $slug = $_GET['course'] ?? 'sankalp-neet';
 $catalog = [
-  'sankalp-neet' => ['title' => 'Sankalp NEET 2027 Complete Biology', 'cat' => 'NEET UG', 'inst' => 'Dr. Amit Tak', 'test' => 'test/challenger-test-1', 'desc' => 'Complete Class 11 & 12 Biology syllabus with 3D molecular models, NCERT line-by-line notes, and 100 full-length mock tests.'],
+  'sankalp-neet' => ['title' => 'Sankalp NEET 2027 Complete Biology', 'cat' => 'NEET UG', 'inst' => 'Dr. Amit Tak', 'test' => 'test/challenger-test-1', 'desc' => 'Complete Class 11 & 12 Biology syllabus with interactive molecular models, NCERT line-by-line notes, and 100 full-length mock tests.'],
   'cuet-biology-mastery' => ['title' => 'CUET UG Biology NCERT Mastery', 'cat' => 'CUET Biology', 'inst' => 'Dr. Amit Tak', 'test' => 'test/statement-based-1', 'desc' => 'Focused CUET domain preparation covering Assertion-Reason, Statement-Based, and NCERT Diagram MCQs.'],
   'class-11-foundation' => ['title' => 'Class 11 Biology (Boards + NEET)', 'cat' => 'Class 11', 'inst' => 'Prof. Neha Verma', 'test' => 'test/11th-master-test-1', 'desc' => 'Build rock-solid fundamentals across Diversity in Living World, Cell Biology, Plant Physiology & Human Physiology.'],
   'class-12-rankers' => ['title' => 'Class 12 Biology (Genetics & Biotech)', 'cat' => 'Class 12', 'inst' => 'Dr. Amit Tak', 'test' => 'test/12th-master-test-1', 'desc' => 'Master Reproduction, Genetics, Molecular Inheritance, Biotechnology & Ecology for Boards + NEET.'],
@@ -22,7 +22,7 @@ include __DIR__ . '/includes/header.php';
           <p class="lead text-muted mb-4"><?= htmlspecialchars($course['desc']) ?></p>
           <ul class="list-unstyled d-flex flex-column gap-2 mb-4">
             <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Mentor: <strong><?= htmlspecialchars($course['inst']) ?></strong></li>
-            <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Includes interactive 3D DNA &amp; Cell visualizations</li>
+            <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Includes interactive DNA &amp; Cell visualizations</li>
             <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Instant access to 18,000+ NCERT MCQs &amp; CBT simulator</li>
           </ul>
           <div class="d-flex flex-wrap gap-3">

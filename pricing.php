@@ -24,7 +24,7 @@ include __DIR__ . '/includes/header.php';
               <ul class="list-unstyled small d-flex flex-column gap-2 text-muted mb-4">
                 <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>All 100 NEET Mock Test Papers</li>
                 <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>18,000+ NCERT MCQs &amp; Solutions</li>
-                <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Interactive 3D Biology Visuals</li>
+                <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Interactive Biology Visuals</li>
                 <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Valid for 30 Days</li>
               </ul>
             </div>
@@ -58,7 +58,7 @@ include __DIR__ . '/includes/header.php';
               <ul class="list-unstyled small d-flex flex-column gap-2 text-muted mb-4">
                 <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Full Year Access to 100 Mock Tests</li>
                 <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>18,000+ MCQs + Analytica Series</li>
-                <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>All 3D Biology Models &amp; NCERT PDFs</li>
+                <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>All Biology Visuals &amp; NCERT PDFs</li>
                 <li><i class="bi bi-check-circle-fill me-2" style="color:var(--bio-bright);"></i>Valid for 12 Months (Save 61%)</li>
               </ul>
             </div>

@@ -46,7 +46,7 @@ include __DIR__ . '/includes/header.php';
   <!-- Anatomy & Physiology Visual Gallery -->
   <section class="section-pad section-mint-soft">
     <div class="container-xl">
-      <h2 class="fw-bold mb-4">Human Anatomy &amp; Laboratory 3D Concepts</h2>
+      <h2 class="fw-bold mb-4">Human Anatomy &amp; Laboratory Concepts</h2>
       <div class="row g-4 reveal-grid">
         <?php
         $anatomy = [

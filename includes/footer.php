@@ -11,7 +11,7 @@
             </div>
           </div>
           <p class="small opacity-75 mb-3">
-            Master Biology. Crack NEET. India's interactive 3D Biology &amp; 100-Paper NEET Mock Test platform with 18,000+ NCERT-aligned MCQs.
+            Master Biology. Crack NEET. India's interactive NEET Biology &amp; 100-Paper Mock Test platform with 18,000+ NCERT-aligned MCQs.
           </p>
           <div class="d-flex gap-2">
             <a href="https://www.youtube.com/@bioeazy" target="_blank" rel="noopener noreferrer" class="social-pill-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
