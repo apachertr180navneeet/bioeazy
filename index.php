@@ -16,7 +16,7 @@ include __DIR__ . '/includes/header.php';
           <h1 class="hero-heading mb-3 hero-animate">
             Master Biology.<br><span class="text-emerald-grad">Crack NEET.</span>
           </h1>
-          <p class="lead mb-4 hero-animate" style="color:var(--bio-muted); font-size:1.08rem;">
+          <p class="lead mb-4 hero-animate">
             Understand concepts, strengthen your NCERT foundation and prepare smarter for your medical entrance journey.
           </p>
           <div class="d-flex flex-wrap gap-3 mb-4 hero-animate">

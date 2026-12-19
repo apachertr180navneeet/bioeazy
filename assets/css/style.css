@@ -36,9 +36,11 @@ html {
 body {
   margin: 0;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
   background-color: var(--bio-bg);
   color: var(--bio-dark);
-  line-height: 1.6;
+  line-height: 1.65;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -48,7 +50,79 @@ body {
 
 h1, h2, h3, h4, h5, h6, .brand-name {
   font-family: 'Poppins', 'Inter', sans-serif;
-  color: var(--bio-dark);
+  color: var(--bio-deep);
+  margin-top: 0;
+}
+
+h1, .h1, .hero-heading, .display-6 {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: clamp(1.85rem, 3.6vw, 2.85rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.18 !important;
+  letter-spacing: -0.025em;
+  color: var(--bio-deep);
+}
+
+h2, .h2 {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: clamp(1.45rem, 2.4vw, 2.05rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.24 !important;
+  letter-spacing: -0.02em;
+  color: var(--bio-deep);
+}
+
+h3, .h3 {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: clamp(1.22rem, 1.8vw, 1.5rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  color: var(--bio-deep);
+}
+
+h4, .h4 {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: 1.18rem !important;
+  font-weight: 600 !important;
+  line-height: 1.35 !important;
+  color: var(--bio-deep);
+}
+
+h5, .h5 {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: 1.06rem !important;
+  font-weight: 600 !important;
+  line-height: 1.38 !important;
+  color: var(--bio-deep);
+}
+
+h6, .h6 {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: 0.96rem !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  color: var(--bio-deep);
+}
+
+p, li {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.97rem;
+  font-weight: 400;
+  line-height: 1.68;
+  color: var(--bio-muted);
+}
+
+p.lead {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(0.98rem, 1.25vw, 1.1rem) !important;
+  font-weight: 400;
+  line-height: 1.68;
+  color: var(--bio-muted);
+}
+
+p.small, .small p {
+  font-size: 0.9rem !important;
+  line-height: 1.6;
 }
 
 .hidden {
@@ -323,8 +397,17 @@ h1, h2, h3, h4, h5, h6, .brand-name {
 }
 
 .cta-dark-section h2,
-.cta-dark-section h3 {
+.cta-dark-section h3,
+.cta-dark-section p,
+.bio-footer h5,
+.bio-footer h6,
+.bio-footer p {
   color: #ffffff;
+}
+
+.cta-dark-section p,
+.bio-footer p {
+  color: rgba(217, 245, 232, 0.86);
 }
 
 .cta-canvas-bg {
@@ -398,8 +481,8 @@ h1, h2, h3, h4, h5, h6, .brand-name {
 
 .back-to-top-btn {
   position: fixed;
-  right: 24px;
-  bottom: 84px;
+  right: 22px;
+  bottom: 22px;
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -1114,19 +1197,20 @@ h1, h2, h3, h4, h5, h6, .brand-name {
   .palette-grid { grid-template-columns: repeat(5, 1fr); max-height: 240px; }
   .results-hero-flex { justify-content: center; }
 
-  .floating-whatsapp {
-    width: 44px;
-    height: 44px;
-    font-size: 1.3rem;
-    right: 14px;
-    bottom: 14px;
+  .back-to-top-btn {
+    width: 36px;
+    height: 36px;
+    right: 12px;
+    bottom: 12px;
   }
 
-  .back-to-top-btn {
-    width: 38px;
-    height: 38px;
-    right: 16px;
-    bottom: 66px;
+  .footer-bottom-bar {
+    padding-bottom: 34px;
+    font-size: 0.78rem !important;
+  }
+
+  .footer-legal-links a {
+    font-size: 0.78rem;
   }
 }
 
@@ -1146,10 +1230,21 @@ body {
 
 .hero-3d-section .d-flex.flex-wrap,
 .section-pad .d-flex.flex-wrap.justify-content-between,
+.bio-card .d-flex.flex-wrap,
+.cta-dark-section .d-flex.flex-wrap,
 .bio-footer .d-flex.gap-2,
 .bio-footer .d-flex.flex-wrap.gap-3,
 .filter-pills {
   justify-content: center !important;
+}
+
+@media (max-width: 576px) {
+  .hero-3d-section .btn-lg,
+  .bio-card .d-flex.flex-wrap .btn,
+  .cta-dark-section .btn-lg {
+    width: 100%;
+    justify-content: center;
+  }
 }
 
 .section-pad .d-flex.flex-wrap.justify-content-between {

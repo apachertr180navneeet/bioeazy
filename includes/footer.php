@@ -1,19 +1,19 @@
-  <!-- Deep Green Premium Footer -->
-  <footer class="bio-footer pt-5 pb-4 mt-auto" id="siteFooter">
+  <!-- Deep Green Compact Footer -->
+  <footer class="bio-footer pt-4 pb-3 mt-auto" id="siteFooter">
     <div class="container-xl position-relative">
-      <div class="row g-4 pb-4 border-bottom border-light border-opacity-10">
+      <div class="row g-3 g-lg-4 pb-3 border-bottom border-light border-opacity-10 align-items-start">
         <div class="col-lg-4">
-          <div class="d-flex align-items-center gap-2 mb-3">
-            <img src="assets/images/logo/bioeazy-logo.png" alt="BioEazy" class="bg-white rounded-3 p-1" style="height:44px; width:auto; object-fit:contain;" />
-            <div>
+          <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-2 mb-2">
+            <img src="assets/images/logo/bioeazy-logo.png" alt="BioEazy" class="bg-white rounded-3 p-1" style="height:38px; width:auto; object-fit:contain;" />
+            <div class="text-start">
               <span class="fs-5 fw-bold text-white d-block" style="font-family:'Poppins',sans-serif; line-height:1.1;">BioEazy</span>
-              <span class="badge" style="background:var(--bio-gold); color:#172B25;">NEET Biology</span>
+              <span class="badge" style="background:var(--bio-gold); color:#172B25; font-size:0.68rem;">NEET Biology</span>
             </div>
           </div>
-          <p class="small opacity-75 mb-3">
-            Master Biology. Crack NEET. India's interactive NEET Biology &amp; 100-Paper Mock Test platform with 18,000+ NCERT-aligned MCQs.
+          <p class="small opacity-75 mb-2 footer-desc-mobile">
+            100 NEET Mock Tests · 18,000+ NCERT MCQs · Class 11 &amp; 12 Biology.
           </p>
-          <div class="d-flex gap-2">
+          <div class="d-flex justify-content-center justify-content-lg-start gap-2">
             <a href="https://www.youtube.com/@bioeazy" target="_blank" rel="noopener noreferrer" class="social-pill-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
             <a href="contact" class="social-pill-btn" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
             <a href="contact" class="social-pill-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
@@ -22,8 +22,8 @@
         </div>
 
         <div class="col-6 col-lg-2">
-          <h6 class="text-white fw-semibold mb-3">Explore</h6>
-          <ul class="list-unstyled small d-flex flex-column gap-2">
+          <h6 class="text-white fw-semibold mb-2">Explore</h6>
+          <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
             <li><a href="about">About BioEazy</a></li>
             <li><a href="courses">Biology Courses</a></li>
             <li><a href="study-material">Study Material</a></li>
@@ -32,8 +32,8 @@
         </div>
 
         <div class="col-6 col-lg-2">
-          <h6 class="text-white fw-semibold mb-3">Student Hub</h6>
-          <ul class="list-unstyled small d-flex flex-column gap-2">
+          <h6 class="text-white fw-semibold mb-2">Student Hub</h6>
+          <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
             <li><a href="pricing">Pricing &amp; Plans</a></li>
             <li><a href="results">NEET Results</a></li>
             <li><a href="faculty">Our Faculty</a></li>
@@ -43,16 +43,15 @@
         </div>
 
         <div class="col-lg-4">
-          <h6 class="text-white fw-semibold mb-3">Stay Updated (Demo Newsletter)</h6>
-          <p class="small opacity-75 mb-2">Get weekly NCERT revision tips and mock test schedules.</p>
-          <form id="footerNewsletterForm" class="d-flex gap-2">
-            <input type="email" class="form-control form-control-sm" required placeholder="Enter your email" />
+          <h6 class="text-white fw-semibold mb-2">Policies &amp; Updates</h6>
+          <form id="footerNewsletterForm" class="d-none d-md-flex gap-2 mb-2">
+            <input type="email" class="form-control form-control-sm" required placeholder="Enter your email for updates" />
             <button type="submit" class="btn btn-sm fw-semibold text-nowrap" style="background:var(--bio-gold); color:#172B25;">Subscribe</button>
           </form>
-          <div id="newsletterStatus" class="small mt-2 hidden" style="color:var(--bio-mint);"></div>
-          <div class="d-flex flex-wrap gap-3 mt-3 small">
+          <div id="newsletterStatus" class="small mb-2 hidden" style="color:var(--bio-mint);"></div>
+          <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2 gap-md-3 small footer-legal-links">
             <a href="privacy-policy">Privacy Policy</a>
-            <a href="terms">Terms &amp; Conditions</a>
+            <a href="terms">Terms</a>
             <a href="refund-policy">Refund Policy</a>
             <a href="shipping-policy">Shipping Policy</a>
             <a href="disclaimer">Disclaimer</a>
@@ -60,17 +59,14 @@
         </div>
       </div>
 
-      <div class="d-flex flex-wrap justify-content-between align-items-center pt-3 small opacity-75">
+      <div class="d-flex flex-wrap justify-content-center justify-content-md-between align-items-center pt-3 gap-1 small opacity-75 footer-bottom-bar">
         <span>© 2026 BioEazy. All rights reserved.</span>
         <span>Design and Developed by GSGWebsoft</span>
       </div>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp & Back-to-Top -->
-  <a href="https://wa.me/919999999999?text=Hi%20BioEazy%2C%20I%20need%20help%20with%20NEET%20Biology" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat on WhatsApp">
-    <i class="bi bi-whatsapp"></i>
-  </a>
+  <!-- Back-to-Top -->
   <button type="button" class="back-to-top-btn" id="backToTopBtn" aria-label="Back to top">
     <i class="bi bi-arrow-up"></i>
   </button>
