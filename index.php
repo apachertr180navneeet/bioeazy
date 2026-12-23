@@ -199,28 +199,28 @@ $ytData = $ytRaw ? json_decode($ytRaw, true) : ['channelUrl' => 'https://www.you
     </div>
   </section>
 
-  <!-- 5. SECONDARY SECTIONS: STUDY MATERIAL, COURSES & RESULTS -->
+  <!-- 5. SECONDARY SECTIONS: YOUTUBE, PRICING & RESULTS -->
   <section class="section-pad section-mint-soft">
     <div class="container-xl">
       <div class="row g-4 reveal-grid">
         <div class="col-md-4">
           <div class="bio-card p-4 d-flex flex-column justify-content-between">
             <div>
-              <span class="section-badge">Study Material</span>
-              <h4 class="fw-bold mb-2">Free NCERT Notes &amp; PDFs</h4>
-              <p class="small text-muted mb-3">Quick revision sheets, diagram banks, and NCERT summary drills.</p>
+              <span class="section-badge">YouTube</span>
+              <h4 class="fw-bold mb-2">Class 11 &amp; 12 Lectures</h4>
+              <p class="small text-muted mb-3">Chapter-wise NCERT Biology video explanations and revision sessions.</p>
             </div>
-            <a href="study-material" class="btn btn-outline-emerald btn-sm w-100">Open Study Material →</a>
+            <a href="youtube" class="btn btn-outline-emerald btn-sm w-100">Watch Videos →</a>
           </div>
         </div>
         <div class="col-md-4">
           <div class="bio-card p-4 d-flex flex-column justify-content-between">
             <div>
-              <span class="section-badge">Courses</span>
-              <h4 class="fw-bold mb-2">NEET &amp; CUET Batches</h4>
-              <p class="small text-muted mb-3">Structured Class 11, Class 12, and NEET Biology preparation courses.</p>
+              <span class="section-badge">Pricing</span>
+              <h4 class="fw-bold mb-2">₹99 · ₹209 · ₹459 Plans</h4>
+              <p class="small text-muted mb-3">Flexible 1 Month, 4 Months, and 12 Months NEET Test Series subscriptions.</p>
             </div>
-            <a href="courses" class="btn btn-outline-emerald btn-sm w-100">Explore Courses →</a>
+            <a href="pricing" class="btn btn-outline-emerald btn-sm w-100">View Pricing →</a>
           </div>
         </div>
         <div class="col-md-4">

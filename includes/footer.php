@@ -27,14 +27,13 @@
             <li><a href="test-series">100 Mock Tests</a></li>
             <li><a href="pricing">Pricing (₹99/₹209/₹459)</a></li>
             <li><a href="youtube">YouTube Videos</a></li>
-            <li><a href="study-material">Study Material</a></li>
+            <li><a href="about">About BioEazy</a></li>
           </ul>
         </div>
 
         <div class="col-6 col-lg-2">
           <h6 class="text-white fw-semibold mb-2">Student Hub</h6>
           <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
-            <li><a href="courses">Biology Courses</a></li>
             <li><a href="results">NEET Results</a></li>
             <li><a href="faculty">Faculty</a></li>
             <li><a href="blog">Biology Blog</a></li>

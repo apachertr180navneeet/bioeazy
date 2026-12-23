@@ -12,7 +12,7 @@ $activePage = $activePage ?? 'home';
   <script>
     (function () {
       var p = window.location.pathname;
-      var base = p.replace(/\/(home|about|courses|course-details|study-material|test-series|results|faculty|blog|blog-details|contact|login|register|student-dashboard|privacy-policy|terms|disclaimer|pricing|refund-policy|shipping-policy|youtube)(\/.*)?$/i, '/')
+      var base = p.replace(/\/(home|about|test-series|results|faculty|blog|blog-details|contact|login|register|student-dashboard|privacy-policy|terms|disclaimer|pricing|refund-policy|shipping-policy|youtube)(\/.*)?$/i, '/')
                   .replace(/\/test\/[^/]+\/?$/i, '/')
                   .replace(/\/[a-z0-9_-]+\.php$/i, '/');
       if (!base.endsWith('/')) base += '/';
@@ -66,8 +66,6 @@ $activePage = $activePage ?? 'home';
             </li>
             <li class="nav-item"><a class="nav-link text-nowrap <?= $activePage === 'pricing' ? 'active' : '' ?>" href="pricing">Pricing</a></li>
             <li class="nav-item"><a class="nav-link text-nowrap <?= $activePage === 'youtube' ? 'active' : '' ?>" href="youtube">YouTube</a></li>
-            <li class="nav-item"><a class="nav-link text-nowrap <?= $activePage === 'study-material' ? 'active' : '' ?>" href="study-material">Study Material</a></li>
-            <li class="nav-item"><a class="nav-link text-nowrap <?= $activePage === 'courses' ? 'active' : '' ?>" href="courses">Courses</a></li>
             <li class="nav-item"><a class="nav-link text-nowrap <?= $activePage === 'about' ? 'active' : '' ?>" href="about">About</a></li>
             <li class="nav-item"><a class="nav-link text-nowrap <?= $activePage === 'contact' ? 'active' : '' ?>" href="contact">Contact</a></li>
           </ul>

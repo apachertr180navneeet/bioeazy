@@ -12,12 +12,9 @@ RewriteRule ^ - [L]
 
 RewriteRule ^(assets|css|js|data|scripts|includes)/ - [L]
 
-# Clean routes for all 17 pages (supports both /page and /page.html)
+# Clean routes for all pages (supports both /page and /page.html)
 RewriteRule ^home(\.html)?/?$ index.php [L]
 RewriteRule ^about(\.html)?/?$ about.php [L]
-RewriteRule ^courses(\.html)?/?$ courses.php [L]
-RewriteRule ^course-details(\.html)?/?$ course-details.php [L]
-RewriteRule ^study-material(\.html)?/?$ study-material.php [L]
 RewriteRule ^test-series(\.html)?/?$ test-series.php [L]
 RewriteRule ^mock-tests(\.html)?/?$ test-series.php [L]
 RewriteRule ^youtube(\.html)?/?$ youtube.php [L]
