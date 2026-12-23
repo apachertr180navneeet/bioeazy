@@ -21,8 +21,8 @@ include __DIR__ . '/includes/header.php';
         </div>
         <div class="col-6 col-md-3">
           <div class="bio-card p-4 text-center">
-            <div class="fs-2 fw-bold" style="color:var(--bio-deep);" data-count-to="355">355</div>
-            <div class="small text-muted">Top Biology Score / 360</div>
+            <div class="fs-2 fw-bold" style="color:var(--bio-deep);" data-count-to="360">360</div>
+            <div class="small text-muted">Target Biology Score / 360</div>
           </div>
         </div>
         <div class="col-6 col-md-3">
@@ -42,7 +42,7 @@ include __DIR__ . '/includes/header.php';
       <div class="row g-4 reveal-grid">
         <?php
         $toppers = [
-          ['name' => 'Ananya Deshmukh', 'score' => '685 / 720', 'bio' => '355 / 360 Biology', 'col' => 'AIIMS Nagpur', 'quote' => 'Solving all 20 Mega Tests and Analytica Assertion-Reasoning papers boosted my speed and accuracy.'],
+          ['name' => 'Ananya Deshmukh', 'score' => '685 / 720', 'bio' => '360 / 360 Biology', 'col' => 'AIIMS Nagpur', 'quote' => 'Solving all 20 Mega Tests and Analytica Assertion-Reasoning papers boosted my speed and accuracy.'],
           ['name' => 'Karan Malhotra', 'score' => '670 / 720', 'bio' => '350 / 360 Biology', 'col' => 'VMMC & Safdarjung', 'quote' => 'BioEazy NCERT Summary MCQs and Diagram tests covered every tricky line asked in the exam.'],
           ['name' => 'Priya Nair', 'score' => '99.8 %ile', 'bio' => 'CUET Bio Topper', 'col' => 'Delhi University', 'quote' => 'The Statement-Based and Column Match series made CUET Biology feel effortless.'],
         ];

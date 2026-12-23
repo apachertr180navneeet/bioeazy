@@ -83,20 +83,50 @@ function mapQuestionType(rawType, idPrefix, q) {
 
   switch (rawType) {
     case 'ar': return 'ASSERTION_REASONING';
-    case 'stmt': return 'STATEMENT_BASED';
+    case 'stmt':
+    case 'twost': return 'STATEMENT_BASED';
     case 'match': return 'COLUMN_MATCH';
     case 'multi': return 'MULTIPLE_STATEMENTS';
     case 'seq': return 'SEQUENCE';
     default:
       if (q.assertion && q.reason) return 'ASSERTION_REASONING';
-      if (q.as && q.re) return 'STATEMENT_BASED';
+      if ((q.as && q.re) || (q.s1 && q.s2)) return 'STATEMENT_BASED';
       if (q.col1 || q.c1) return 'COLUMN_MATCH';
       if (q.stmts) return 'MULTIPLE_STATEMENTS';
       return 'STANDARD';
   }
 }
 
-function normalizeQuestion(q, idx, testMeta, chapters, subjects) {
+function normalizeQuestion(rawQ, idx, testMeta, chapters, subjects) {
+  let q = rawQ;
+  if (Array.isArray(rawQ)) {
+    // Tuple format: [subjectIdx, chapter, typeCode, prompt, choicesArrayOrCorrectIdx, explanation]
+    const typeCodeMap = { N: 'std', A: 'ar', S: 'stmt', M: 'match' };
+    const mappedType = typeCodeMap[rawQ[2]] || 'std';
+    const stdAR = [
+      'Both A and R are true and R is the correct explanation of A',
+      'Both A and R are true but R is NOT the correct explanation of A',
+      'A is true but R is false',
+      'A is false but R is true'
+    ];
+    const stdStmt = [
+      'Both Statement I and Statement II are correct',
+      'Both Statement I and Statement II are incorrect',
+      'Statement I is correct but Statement II is incorrect',
+      'Statement I is incorrect but Statement II is correct'
+    ];
+    const hasChoicesArr = Array.isArray(rawQ[4]);
+    q = {
+      s: rawQ[0],
+      ch: rawQ[1],
+      t: mappedType,
+      q: String(rawQ[3] || '').replace(/<br\s*\/?>/gi, '\n'),
+      o: hasChoicesArr ? rawQ[4] : (mappedType === 'ar' ? stdAR : stdStmt),
+      a: hasChoicesArr ? 0 : (typeof rawQ[4] === 'number' ? rawQ[4] : 0),
+      e: rawQ[5] || ''
+    };
+  }
+
   const type = mapQuestionType(q.t, testMeta.id, q);
   const subject = inferSubject(q, idx, chapters, subjects);
   const chapter = typeof q.c === 'number' ? (chapters[q.c] || '') : (q.ch || '');
@@ -139,6 +169,8 @@ function normalizeQuestion(q, idx, testMeta, chapters, subjects) {
     } else {
       out.statements = [`Statement I: ${q.as}`, `Statement II: ${q.re}`];
     }
+  } else if (q.s1 && q.s2) {
+    out.statements = [`Statement I: ${q.s1}`, `Statement II: ${q.s2}`];
   }
 
   const stmtsSource = Array.isArray(q.stmts) ? q.stmts : (Array.isArray(q.st) ? q.st : null);

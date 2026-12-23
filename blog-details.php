@@ -3,7 +3,7 @@ $slug = $_GET['post'] ?? 'ncert-line-by-line-strategy';
 $articles = [
   'ncert-line-by-line-strategy' => [
     'tag' => 'NEET Strategy',
-    'title' => 'How to Read NCERT Biology Line-by-Line for 350+ Marks',
+    'title' => 'How to Read NCERT Biology Line-by-Line for 360 in NEET Biology',
     'body' => 'Over 95% of NEET Biology questions come directly from NCERT text, diagrams, and chapter summaries. Read each chapter in three passes: first for conceptual flow, second to highlight scientists, values, and exceptions, and third by solving a Challenger chapter mock test immediately afterward.'
   ],
   'assertion-reasoning-tricks' => [

@@ -28,10 +28,10 @@ include __DIR__ . '/includes/header.php';
       <div class="row g-4 reveal-grid" id="coursesGrid">
         <?php
         $courses = [
-          ['slug' => 'sankalp-neet', 'cat' => 'NEET', 'badge' => 'Bestseller', 'title' => 'Sankalp NEET 2027 Complete Biology', 'inst' => 'Dr. Amit Tak', 'dur' => '12 Months · 100 Mock Tests', 'model' => 'dna'],
-          ['slug' => 'cuet-biology-mastery', 'cat' => 'CUET', 'badge' => 'CUET Special', 'title' => 'CUET UG Biology NCERT Mastery', 'inst' => 'Dr. Amit Tak', 'dur' => '4 Months · 40+ Mock Sets', 'model' => 'molecules'],
-          ['slug' => 'class-11-foundation', 'cat' => 'Class 11', 'badge' => 'Foundation', 'title' => 'Class 11 Biology (Boards + NEET)', 'inst' => 'Prof. Neha Verma', 'dur' => 'Full Year · 22 Chapters', 'model' => 'human-cell'],
-          ['slug' => 'class-12-rankers', 'cat' => 'Class 12', 'badge' => 'Rankers', 'title' => 'Class 12 Biology (Genetics & Biotech)', 'inst' => 'Dr. Amit Tak', 'dur' => 'Full Year · 16 Chapters', 'model' => 'chromosomes'],
+          ['slug' => 'sankalp-neet', 'cat' => 'NEET', 'badge' => 'Bestseller', 'title' => '360 in NEET Biology + Full Mock Batch', 'inst' => 'BioEazy Academic Team', 'dur' => '12 Months · 100 Mock Tests', 'model' => 'dna'],
+          ['slug' => 'cuet-biology-mastery', 'cat' => 'CUET', 'badge' => 'CUET Special', 'title' => 'CUET UG Biology NCERT Mastery', 'inst' => 'BioEazy Academic Team', 'dur' => '4 Months · 40+ Mock Sets', 'model' => 'molecules'],
+          ['slug' => 'class-11-foundation', 'cat' => 'Class 11', 'badge' => 'Foundation', 'title' => 'Class 11 Biology (Boards + NEET)', 'inst' => 'BioEazy Academic Team', 'dur' => 'Full Year · 22 Chapters', 'model' => 'human-cell'],
+          ['slug' => 'class-12-rankers', 'cat' => 'Class 12', 'badge' => 'Rankers', 'title' => 'Class 12 Biology (Genetics & Biotech)', 'inst' => 'BioEazy Academic Team', 'dur' => 'Full Year · 16 Chapters', 'model' => 'chromosomes'],
         ];
         foreach ($courses as $c): ?>
           <div class="col-md-6 col-lg-3 course-item" data-cat="<?= htmlspecialchars($c['cat']) ?>" data-title="<?= htmlspecialchars(strtolower($c['title'] . ' ' . $c['cat'] . ' ' . $c['inst'])) ?>">

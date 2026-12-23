@@ -26,7 +26,7 @@ include __DIR__ . '/includes/header.php';
         <p class="mb-0">Once approved, refunds are processed within <strong>5–7 business days</strong> and credited back to the original payment method (UPI, Debit/Credit Card, or NetBanking) via our payment partner.</p>
 
         <h5 class="fw-bold mt-2">4. How to Request a Refund</h5>
-        <p class="mb-0">Email your Transaction ID, registered email, and reason to <a href="mailto:support@bioeazy.edu.in">support@bioeazy.edu.in</a> or reach out via our <a href="contact">Contact Page</a>.</p>
+        <p class="mb-0">Email your Transaction ID, registered email, and reason to <a href="mailto:bioeazy2020@gmail.com">bioeazy2020@gmail.com</a> or reach out via our <a href="contact">Contact Page</a>.</p>
       </div>
     </div>
   </section>

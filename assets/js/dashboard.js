@@ -43,9 +43,12 @@ if (dashRoot) {
   dashRoot.innerHTML = `
     <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
       <div>
-        <span class="section-badge">Student Dashboard (Local Browser Demo)</span>
+        <span class="section-badge">Student Dashboard</span>
         <h1 class="fw-bold mb-1">Welcome, ${student?.name ? student.name : 'NEET Aspirant'}!</h1>
-        <p class="text-muted mb-0">${student?.email ? `Signed in (Demo): ${student.email}` : 'Sign in or register to personalize your demo profile. Your mock test attempts are tracked automatically.'}</p>
+        <p class="text-muted mb-0">
+          ${student?.email ? `Signed in: ${student.email}` : 'Sign in or register to personalize your profile.'}
+          ${student?.subscription ? ` · Active Plan: <strong>${student.subscription.plan.toUpperCase()} (${student.subscription.duration} · ₹${student.subscription.amountInr})</strong>` : ''}
+        </p>
       </div>
       <div class="d-flex gap-2">
         <a href="test-series" class="btn btn-emerald btn-sm px-3">Launch Mock Test</a>

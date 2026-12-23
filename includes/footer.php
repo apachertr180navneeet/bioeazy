@@ -7,48 +7,47 @@
             <img src="assets/images/logo/bioeazy-logo.png" alt="BioEazy" class="bg-white rounded-3 p-1" style="height:38px; width:auto; object-fit:contain;" />
             <div class="text-start">
               <span class="fs-5 fw-bold text-white d-block" style="font-family:'Poppins',sans-serif; line-height:1.1;">BioEazy</span>
-              <span class="badge" style="background:var(--bio-gold); color:#172B25; font-size:0.68rem;">NEET Biology</span>
+              <span class="badge" style="background:var(--bio-gold); color:#172B25; font-size:0.68rem;">360 in NEET Biology</span>
             </div>
           </div>
-          <p class="small opacity-75 mb-2 footer-desc-mobile">
-            100 NEET Mock Tests · 18,000+ NCERT MCQs · Class 11 &amp; 12 Biology.
+          <p class="small opacity-75 mb-2">
+            100 NEET Mock Tests · 18,000+ NCERT MCQs · Official Email:
+            <a href="mailto:bioeazy2020@gmail.com" class="text-white text-decoration-underline">bioeazy2020@gmail.com</a>
           </p>
           <div class="d-flex justify-content-center justify-content-lg-start gap-2">
             <a href="https://www.youtube.com/@bioeazy" target="_blank" rel="noopener noreferrer" class="social-pill-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-            <a href="contact" class="social-pill-btn" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
-            <a href="contact" class="social-pill-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-            <a href="contact" class="social-pill-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:bioeazy2020@gmail.com" class="social-pill-btn" aria-label="Email BioEazy"><i class="bi bi-envelope-fill"></i></a>
+            <a href="youtube" class="social-pill-btn" aria-label="BioEazy Lectures"><i class="bi bi-play-btn-fill"></i></a>
           </div>
         </div>
 
         <div class="col-6 col-lg-2">
           <h6 class="text-white fw-semibold mb-2">Explore</h6>
           <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
-            <li><a href="about">About BioEazy</a></li>
-            <li><a href="courses">Biology Courses</a></li>
-            <li><a href="study-material">Study Material</a></li>
             <li><a href="test-series">100 Mock Tests</a></li>
+            <li><a href="pricing">Pricing (₹99/₹209/₹459)</a></li>
+            <li><a href="youtube">YouTube Videos</a></li>
+            <li><a href="study-material">Study Material</a></li>
           </ul>
         </div>
 
         <div class="col-6 col-lg-2">
           <h6 class="text-white fw-semibold mb-2">Student Hub</h6>
           <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
-            <li><a href="pricing">Pricing &amp; Plans</a></li>
+            <li><a href="courses">Biology Courses</a></li>
             <li><a href="results">NEET Results</a></li>
-            <li><a href="faculty">Our Faculty</a></li>
+            <li><a href="faculty">Faculty</a></li>
             <li><a href="blog">Biology Blog</a></li>
             <li><a href="student-dashboard">Dashboard</a></li>
           </ul>
         </div>
 
         <div class="col-lg-4">
-          <h6 class="text-white fw-semibold mb-2">Policies &amp; Updates</h6>
-          <form id="footerNewsletterForm" class="d-none d-md-flex gap-2 mb-2">
-            <input type="email" class="form-control form-control-sm" required placeholder="Enter your email for updates" />
-            <button type="submit" class="btn btn-sm fw-semibold text-nowrap" style="background:var(--bio-gold); color:#172B25;">Subscribe</button>
-          </form>
-          <div id="newsletterStatus" class="small mb-2 hidden" style="color:var(--bio-mint);"></div>
+          <h6 class="text-white fw-semibold mb-2">Policies &amp; Support</h6>
+          <p class="small mb-2">
+            <i class="bi bi-envelope me-1"></i>
+            <a href="mailto:bioeazy2020@gmail.com" class="text-decoration-underline">bioeazy2020@gmail.com</a>
+          </p>
           <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2 gap-md-3 small footer-legal-links">
             <a href="privacy-policy">Privacy Policy</a>
             <a href="terms">Terms</a>

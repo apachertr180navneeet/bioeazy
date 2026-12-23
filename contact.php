@@ -13,8 +13,8 @@ include __DIR__ . '/includes/header.php';
           <p class="text-muted mb-4">Have questions about NEET Biology mock tests, NCERT notes, or courses? Reach out or check our FAQs below.</p>
           <div class="bio-card p-4 mb-4">
             <div class="d-flex flex-column gap-3 small">
-              <div><i class="bi bi-envelope-fill me-2" style="color:var(--bio-emerald);"></i><strong>Email:</strong> support@bioeazy.edu.in</div>
-              <div><i class="bi bi-youtube text-danger me-2"></i><strong>YouTube:</strong> BioEazy by Dr. Amit Tak</div>
+              <div><i class="bi bi-envelope-fill me-2" style="color:var(--bio-emerald);"></i><strong>Official Email:</strong> <a href="mailto:bioeazy2020@gmail.com">bioeazy2020@gmail.com</a></div>
+              <div><i class="bi bi-youtube text-danger me-2"></i><strong>YouTube:</strong> <a href="youtube">BioEazy Official Channel</a></div>
               <div><i class="bi bi-clock-fill me-2" style="color:var(--bio-gold);"></i><strong>Hours:</strong> Mon–Sat, 9 AM – 7 PM IST</div>
             </div>
           </div>
@@ -84,7 +84,7 @@ include __DIR__ . '/includes/header.php';
     const msg = document.getElementById('cMsg').value.trim();
     const subject = encodeURIComponent(`BioEazy Enquiry (${exam}) from ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nExam: ${exam}\n\n${msg}`);
-    window.location.href = `mailto:support@bioeazy.edu.in?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:bioeazy2020@gmail.com?subject=${subject}&body=${body}`;
     return 'Opening your email app with the pre-filled enquiry.';
   });
 </script>

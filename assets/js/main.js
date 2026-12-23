@@ -2,6 +2,32 @@ import { ALL_TESTS } from '../../js/catalog.js';
 import { initHero3DScene, initAssetLibraryViewers } from './three-scene.js';
 import { initGsapAnimations } from './animations.js';
 
+// Dark / Bright Mode Theme Switcher (persisted in localStorage)
+function applySiteTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  try { localStorage.setItem('bioeazy_theme', theme); } catch {}
+  document.querySelectorAll('.theme-toggle-btn').forEach((btn) => {
+    const moon = btn.querySelector('.theme-icon-moon');
+    const sun = btn.querySelector('.theme-icon-sun');
+    if (moon && sun) {
+      moon.classList.toggle('hidden', theme === 'dark');
+      sun.classList.toggle('hidden', theme !== 'dark');
+    }
+  });
+}
+
+const initialTheme = (() => {
+  try { return localStorage.getItem('bioeazy_theme') || 'light'; } catch { return 'light'; }
+})();
+applySiteTheme(initialTheme);
+
+document.querySelectorAll('.theme-toggle-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme') || 'light';
+    applySiteTheme(current === 'dark' ? 'light' : 'dark');
+  });
+});
+
 // Initialize 3D Hero & Asset Library if present on page
 initHero3DScene('hero3DCanvas');
 initAssetLibraryViewers();

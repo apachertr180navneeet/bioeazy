@@ -24,6 +24,79 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* ========================
+   DARK MODE VARIABLES
+======================== */
+html[data-theme="dark"] {
+  --bio-bg: #0b1412;
+  --bio-white: #12211d;
+  --bio-dark: #e6f4ee;
+  --bio-muted: #9fc0b3;
+  --bio-border: rgba(217, 245, 232, 0.14);
+  --bio-mint: rgba(37, 183, 122, 0.18);
+  --bio-deep: #d9f5e8;
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.65);
+}
+
+html[data-theme="dark"] .bio-navbar {
+  background: rgba(11, 20, 18, 0.92) !important;
+}
+
+html[data-theme="dark"] .bg-white {
+  background-color: #101d1a !important;
+}
+
+html[data-theme="dark"] .bg-light {
+  background-color: #162823 !important;
+  color: #e6f4ee !important;
+}
+
+html[data-theme="dark"] .hero-3d-section,
+html[data-theme="dark"] .section-mint-soft {
+  background: linear-gradient(180deg, #0e1a17 0%, #0b1412 100%) !important;
+}
+
+html[data-theme="dark"] .bio-footer {
+  background: #07100e;
+}
+
+html[data-theme="dark"] .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+html[data-theme="dark"] .form-control,
+html[data-theme="dark"] .form-select,
+html[data-theme="dark"] .accordion-item,
+html[data-theme="dark"] .accordion-button {
+  background-color: #162823;
+  color: #e6f4ee;
+  border-color: rgba(217, 245, 232, 0.16);
+}
+
+html[data-theme="dark"] .table {
+  color: #e6f4ee;
+}
+
+.theme-toggle-btn {
+  border: 1px solid var(--bio-border);
+  background: var(--bio-white);
+  color: var(--bio-dark);
+  border-radius: 9px;
+  padding: 6px 10px;
+}
+
+.theme-toggle-btn:hover {
+  background: var(--bio-mint);
+  color: var(--bio-emerald);
+}
+
+.nav-link-featured {
+  background: rgba(37, 183, 122, 0.12);
+  color: var(--bio-emerald) !important;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }

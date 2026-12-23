@@ -1,118 +1,115 @@
 <?php
-$pageTitle = 'BioEazy — Master Biology. Crack NEET.';
+$pageTitle = 'BioEazy — 360 in NEET Biology | 100 NEET Mock Tests';
 $activePage = 'home';
 include __DIR__ . '/includes/header.php';
+
+$ytRaw = @file_get_contents(__DIR__ . '/data/youtube-videos.json');
+$ytData = $ytRaw ? json_decode($ytRaw, true) : ['channelUrl' => 'https://www.youtube.com/@bioeazy', 'classes' => []];
 ?>
 <main>
-  <!-- HERO SECTION -->
+  <!-- 1. HERO BANNER (TEST SERIES PRIORITY + 360 IN NEET BIOLOGY) -->
   <section class="hero-3d-section py-5">
     <div class="container-xl py-lg-4">
-      <div class="row align-items-center g-5">
+      <div class="row align-items-center g-4 g-lg-5">
         <div class="col-lg-6">
           <div class="hero-pill mb-3 hero-animate">
-            <i class="bi bi-stars" style="color:var(--bio-emerald);"></i>
-            <span>Interactive NEET Biology Platform</span>
+            <i class="bi bi-lightning-charge-fill" style="color:var(--bio-emerald);"></i>
+            <span>Ready to Score 360 in NEET Biology</span>
           </div>
           <h1 class="hero-heading mb-3 hero-animate">
-            Master Biology.<br><span class="text-emerald-grad">Crack NEET.</span>
+            <span class="text-emerald-grad">360 in NEET Biology</span><br>Master Test Series.
           </h1>
           <p class="lead mb-4 hero-animate">
-            Understand concepts, strengthen your NCERT foundation and prepare smarter for your medical entrance journey.
+            Practice smarter with <strong>100 Full-Length NEET Mock Tests (18,000 MCQs)</strong>, instant +4/-1 analytics, NCERT line-by-line solutions, and chapter-wise video revision.
           </p>
-          <div class="d-flex flex-wrap gap-3 mb-4 hero-animate">
-            <a href="courses" class="btn btn-emerald btn-lg px-4 fw-semibold">
-              <i class="bi bi-compass me-2"></i>Explore Courses
+          <div class="d-flex flex-wrap justify-content-center gap-3 mb-4 hero-animate">
+            <a href="test/challenger-test-1" class="btn btn-emerald btn-lg px-4 fw-semibold">
+              <i class="bi bi-play-circle-fill me-2"></i>Start Test
             </a>
-            <a href="test/challenger-test-1" class="btn btn-outline-emerald btn-lg px-4 fw-semibold">
-              <i class="bi bi-play-circle me-2"></i>Start Free Learning
+            <a href="test-series" class="btn btn-outline-emerald btn-lg px-4 fw-semibold">
+              <i class="bi bi-grid-3x3-gap me-2"></i>Explore Test Series
             </a>
           </div>
-          <div class="d-flex flex-wrap gap-4 small fw-semibold hero-animate" style="color:var(--bio-muted);">
-            <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>100 NEET Mock Tests</span>
-            <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>18,000+ MCQs</span>
-            <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>Interactive NCERT Visuals</span>
+          <div class="d-flex flex-wrap justify-content-center gap-4 small fw-semibold hero-animate" style="color:var(--bio-muted);">
+            <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>100 Mock Papers</span>
+            <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>18,000 NCERT MCQs</span>
+            <span><i class="bi bi-check-circle-fill me-1" style="color:var(--bio-bright);"></i>Plans from ₹99</span>
           </div>
         </div>
 
         <div class="col-lg-6 hero-animate">
-          <div class="hero-3d-stage" id="hero3DCanvas">
-            <!-- Three.js renders rotating DNA Double Helix, Cell, Molecules & Particles here -->
-          </div>
+          <div class="hero-3d-stage" id="hero3DCanvas"></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- A. ABOUT BIOEAZY -->
-  <section class="section-pad bg-white">
+  <!-- 2. FEATURED TEST SERIES PACKAGES & PRICING (PROMINENT AT TOP OF HOMEPAGE) -->
+  <section class="section-pad bg-white border-bottom" id="sec-home-test-series">
     <div class="container-xl">
-      <div class="row align-items-center g-5 reveal-grid">
-        <div class="col-lg-5 reveal-item">
-          <div class="bio-card p-4 text-center" style="background:linear-gradient(135deg,#F7FAF8,#D9F5E8);">
-            <div class="asset-3d-stage mb-3" data-3d-model="human-cell" data-3d-label="3D Human Cell"></div>
-            <h6 class="fw-bold mb-1">Interactive Cell &amp; Organelle View</h6>
-            <p class="small text-muted mb-0">Visualize NCERT structures clearly instead of rote memorization.</p>
-          </div>
-        </div>
-        <div class="col-lg-7 reveal-item">
-          <span class="section-badge">About BioEazy</span>
-          <h2 class="fw-bold mb-3">Science-First NEET Biology Education</h2>
-          <p class="text-muted mb-4">
-            Founded by Dr. Amit Tak, BioEazy combines line-by-line NCERT clarity, interactive biological models, and 100 full-length NTA-pattern CBT mock tests (18,000 MCQs) so every medical aspirant builds deep conceptual mastery.
-          </p>
-          <div class="row g-3 mb-4">
-            <div class="col-sm-4">
-              <div class="bio-card p-3 text-center">
-                <div class="fs-3 fw-bold" style="color:var(--bio-emerald);" data-count-to="100">100</div>
-                <div class="small text-muted">Full Mock Papers</div>
-              </div>
-            </div>
-            <div class="col-sm-4">
-              <div class="bio-card p-3 text-center">
-                <div class="fs-3 fw-bold" style="color:var(--bio-deep);" data-count-to="18000" data-count-suffix="+">18,000+</div>
-                <div class="small text-muted">NCERT MCQs</div>
-              </div>
-            </div>
-            <div class="col-sm-4">
-              <div class="bio-card p-3 text-center">
-                <div class="fs-3 fw-bold" style="color:var(--bio-gold);" data-count-to="12">12</div>
-                <div class="small text-muted">Biology Models</div>
-              </div>
-            </div>
-          </div>
-          <a href="about" class="btn btn-outline-emerald fw-semibold">Discover Our Story →</a>
-        </div>
+      <div class="text-center mb-5">
+        <span class="section-badge">NEET Biology Test Series</span>
+        <h2 class="fw-bold mb-2">Ready to Score 360 in NEET Biology</h2>
+        <p class="lead mx-auto" style="max-width:660px;">
+          Choose a Test Series plan to unlock all 100 full-length NEET papers (Challenger, Progress, 11th &amp; 12th Master, Mega &amp; Analytica).
+        </p>
       </div>
-    </div>
-  </section>
 
-  <!-- B. COURSES -->
-  <section class="section-pad section-mint-soft">
-    <div class="container-xl">
-      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
-        <div>
-          <span class="section-badge">Courses</span>
-          <h2 class="fw-bold mb-1">Structured NEET &amp; Class 11–12 Courses</h2>
-          <p class="text-muted mb-0">Focused batches built around NCERT mastery and regular mock testing.</p>
+      <!-- 3 Subscription Plans -->
+      <div class="row g-4 mb-5 reveal-grid">
+        <div class="col-md-4">
+          <div class="bio-card p-4 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge mb-3" style="background:var(--bio-mint); color:var(--bio-deep);">Monthly · 1 Month</span>
+              <h4 class="fw-bold">Monthly Plan</h4>
+              <div class="fs-2 fw-bold my-2" style="color:var(--bio-emerald);">₹99 <span class="fs-6 fw-normal text-muted">/ 1 Month</span></div>
+              <p class="small text-muted mb-3">Full access to all 100 NEET Mock Tests &amp; 18,000 MCQs for 1 month.</p>
+            </div>
+            <a href="register?plan=monthly&duration=1+Month&amount=99" class="btn btn-outline-emerald w-100 fw-semibold">Select Monthly (₹99) →</a>
+          </div>
         </div>
-        <a href="courses" class="btn btn-emerald btn-sm px-3">View All Courses →</a>
+        <div class="col-md-4">
+          <div class="bio-card p-4 d-flex flex-column justify-content-between" style="border:2px solid var(--bio-emerald);">
+            <div>
+              <span class="badge mb-3" style="background:var(--bio-gold); color:#172B25;">Quarterly · 4 Months</span>
+              <h4 class="fw-bold">Quarterly Plan</h4>
+              <div class="fs-2 fw-bold my-2" style="color:var(--bio-deep);">₹209 <span class="fs-6 fw-normal text-muted">/ 4 Months</span></div>
+              <p class="small text-muted mb-3">Complete Test Series + NCERT Solutions + Analytica Series for 4 months.</p>
+            </div>
+            <a href="register?plan=quarterly&duration=4+Months&amount=209" class="btn btn-emerald w-100 fw-semibold">Select Quarterly (₹209) →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bio-card p-4 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge mb-3" style="background:var(--bio-mint); color:var(--bio-deep);">Yearly · 12 Months</span>
+              <h4 class="fw-bold">Yearly Plan</h4>
+              <div class="fs-2 fw-bold my-2" style="color:var(--bio-emerald);">₹459 <span class="fs-6 fw-normal text-muted">/ 12 Months</span></div>
+              <p class="small text-muted mb-3">Full year NEET &amp; CUET Biology Test Series + all future updates.</p>
+            </div>
+            <a href="register?plan=yearly&duration=12+Months&amount=459" class="btn btn-deep w-100 fw-semibold">Select Yearly (₹459) →</a>
+          </div>
+        </div>
       </div>
-      <div class="row g-4 reveal-grid">
+
+      <!-- 6 Test Series Highlights -->
+      <div class="row g-3 reveal-grid">
         <?php
-        $homeCourses = [
-          ['tag' => 'NEET UG', 'title' => 'Sankalp NEET 2027 Complete Biology', 'desc' => 'Complete Class 11 & 12 NCERT decoding + 100 CBT mock tests.', 'link' => 'course-details?course=sankalp-neet'],
-          ['tag' => 'Class 11', 'title' => 'Class 11 Foundation Biology', 'desc' => 'Master Cell Biology, Plant & Human Physiology with interactive visuals.', 'link' => 'course-details?course=class-11-foundation'],
-          ['tag' => 'Class 12', 'title' => 'Class 12 Boards + NEET Rankers', 'desc' => 'Genetics, Biotechnology & Ecology with line-by-line PYQs.', 'link' => 'course-details?course=class-12-rankers'],
+        $seriesCards = [
+          ['name' => 'Challenger Series', 'count' => '30 Tests', 'desc' => 'Chapter-wise NEET mastery papers (5,400 MCQs)', 'url' => 'test/challenger-test-1'],
+          ['name' => 'Progress Series', 'count' => '10 Tests', 'desc' => 'Multi-chapter cumulative assessments (1,800 MCQs)', 'url' => 'test/progress-test-1'],
+          ['name' => '11th & 12th Master', 'count' => '20 Tests', 'desc' => 'Complete Class 11 & Class 12 syllabus papers', 'url' => 'test/11th-master-test-1'],
+          ['name' => 'Mega & Analytica', 'count' => '40 Tests', 'desc' => 'Full syllabus + Assertion, Statement, Match & Diagram', 'url' => 'test/mega-test-1'],
         ];
-        foreach ($homeCourses as $hc): ?>
-          <div class="col-md-4">
+        foreach ($seriesCards as $sc): ?>
+          <div class="col-sm-6 col-lg-3">
             <div class="bio-card p-4 d-flex flex-column justify-content-between">
               <div>
-                <span class="badge mb-3" style="background:var(--bio-mint); color:var(--bio-deep);"><?= htmlspecialchars($hc['tag']) ?></span>
-                <h5 class="fw-bold mb-2"><?= htmlspecialchars($hc['title']) ?></h5>
-                <p class="small text-muted mb-4"><?= htmlspecialchars($hc['desc']) ?></p>
+                <span class="badge mb-2" style="background:var(--bio-mint); color:var(--bio-deep);"><?= htmlspecialchars($sc['count']) ?></span>
+                <h5 class="fw-bold mb-2"><?= htmlspecialchars($sc['name']) ?></h5>
+                <p class="small text-muted mb-3"><?= htmlspecialchars($sc['desc']) ?></p>
               </div>
-              <a href="<?= htmlspecialchars($hc['link']) ?>" class="btn btn-outline-emerald btn-sm w-100 fw-semibold">Course Details →</a>
+              <a href="<?= htmlspecialchars($sc['url']) ?>" class="btn btn-outline-emerald btn-sm w-100 fw-semibold">Attempt Test →</a>
             </div>
           </div>
         <?php endforeach; ?>
@@ -120,158 +117,150 @@ include __DIR__ . '/includes/header.php';
     </div>
   </section>
 
-  <!-- C. WHY CHOOSE BIOEAZY -->
-  <section class="section-pad bg-white">
+  <!-- 3. WHY ATTEMPT BIOEAZY TESTS -->
+  <section class="section-pad section-mint-soft">
     <div class="container-xl">
       <div class="text-center mb-5">
-        <span class="section-badge">Why BioEazy</span>
-        <h2 class="fw-bold">Designed for 340+ in NEET Biology</h2>
+        <span class="section-badge">Benefits of Attempting Tests</span>
+        <h2 class="fw-bold">Designed for 360 in NEET Biology</h2>
       </div>
       <div class="row g-4 reveal-grid">
-        <?php
-        $features = [
-          ['icon' => 'bi-diagram-3', 'title' => 'Interactive Scientific Models', 'desc' => 'Explore DNA, cells, and molecules in real time to lock concepts into visual memory.'],
-          ['icon' => 'bi-journal-check', 'title' => '100 Full Mock Papers', 'desc' => '18,000 MCQs across Challenger, Progress, Master, Mega, and Analytica series.'],
-          ['icon' => 'bi-graph-up-arrow', 'title' => 'Instant +4/-1 Analytics', 'desc' => 'Subject-wise accuracy breakdown and step-by-step NCERT explanations.'],
-          ['icon' => 'bi-lightning-charge', 'title' => 'Zero Distractions', 'desc' => 'Clean, fast, mobile-ready CBT interface with Question Palette & timer.'],
-        ];
-        foreach ($features as $ft): ?>
-          <div class="col-sm-6 col-lg-3">
-            <div class="bio-card p-4">
-              <div class="icon-tile-3d mb-3"><i class="bi <?= $ft['icon'] ?>"></i></div>
-              <h5 class="fw-bold mb-2"><?= htmlspecialchars($ft['title']) ?></h5>
-              <p class="small text-muted mb-0"><?= htmlspecialchars($ft['desc']) ?></p>
-            </div>
-          </div>
-        <?php endforeach; ?>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3D BIOLOGY ASSET LIBRARY (12 MODELS) -->
-  <section class="section-pad section-mint-soft" id="sec-3d-library">
-    <div class="container-xl">
-      <div class="text-center mb-5">
-        <span class="section-badge">Biology Visual Library</span>
-        <h2 class="fw-bold">12 Interactive Biology Concepts</h2>
-        <p class="text-muted mx-auto" style="max-width:620px;">Explore core NEET Biology structures with interactive scientific visuals.</p>
-      </div>
-      <div class="row g-4 reveal-grid">
-        <?php
-        $models = [
-          ['id' => 'dna', 'name' => 'DNA Double Helix'],
-          ['id' => 'human-cell', 'name' => 'Human Cell'],
-          ['id' => 'plant-cell', 'name' => 'Plant Cell'],
-          ['id' => 'molecules', 'name' => 'Biological Molecules'],
-          ['id' => 'chromosomes', 'name' => 'Chromosomes'],
-          ['id' => 'microscope', 'name' => 'Compound Microscope'],
-        ];
-        foreach ($models as $m): ?>
-          <div class="col-md-6 col-lg-4">
-            <div class="bio-card p-3">
-              <div class="asset-3d-stage mb-3" data-3d-model="<?= htmlspecialchars($m['id']) ?>" data-3d-label="<?= htmlspecialchars($m['name']) ?>"></div>
-              <div class="d-flex justify-content-between align-items-center px-1">
-                <h6 class="fw-bold mb-0"><?= htmlspecialchars($m['name']) ?></h6>
-                <span class="badge" style="background:var(--bio-mint); color:var(--bio-deep);">Interactive</span>
-              </div>
-            </div>
-          </div>
-        <?php endforeach; ?>
-      </div>
-      <div class="text-center mt-4 small text-muted">
-        Additional anatomy visuals (Human Heart, Brain, Skeleton, Lab, Digestive &amp; Respiratory Systems) are available in <a href="study-material" class="fw-semibold" style="color:var(--bio-emerald);">Study Material →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- D & E. STUDY MATERIAL + TEST SERIES PREVIEW -->
-  <section class="section-pad bg-white">
-    <div class="container-xl">
-      <div class="row g-4 reveal-grid">
-        <div class="col-lg-6">
-          <div class="bio-card p-4 p-md-5">
-            <span class="section-badge">Study Material</span>
-            <h3 class="fw-bold mb-2">Free NCERT Notes &amp; PDFs</h3>
-            <p class="text-muted mb-4">Downloadable NCERT high-yield revision sheets, diagram banks, and chapter-wise summaries.</p>
-            <div class="d-flex flex-wrap gap-2">
-              <a href="study-material" class="btn btn-emerald">Browse Study Material →</a>
-              <a href="assets/documents/sample-study-material/ncert-biology-quick-notes.html" target="_blank" class="btn btn-outline-emerald">Open Sample Notes</a>
-            </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="bio-card p-4">
+            <div class="icon-tile-3d mb-3"><i class="bi bi-journal-check"></i></div>
+            <h5 class="fw-bold">100 Full Mock Papers</h5>
+            <p class="small text-muted mb-0">18,000 NCERT-based MCQs covering every single chapter of Class 11 &amp; 12.</p>
           </div>
         </div>
-        <div class="col-lg-6">
-          <div class="bio-card p-4 p-md-5" style="background:linear-gradient(135deg,#F7FAF8,#D9F5E8);">
-            <span class="section-badge">Test Series</span>
-            <h3 class="fw-bold mb-2">100 NEET Mock Tests (18,000 MCQs)</h3>
-            <p class="text-muted mb-4">Full 180-minute NTA CBT timer, Question Palette, +4 / -1 marking, and instant answer review.</p>
-            <div class="d-flex flex-wrap gap-2">
-              <a href="test-series" class="btn btn-deep">Explore All 100 Tests →</a>
-              <a href="test/challenger-test-1" class="btn btn-emerald">Try Challenger Test 1</a>
-            </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="bio-card p-4">
+            <div class="icon-tile-3d mb-3"><i class="bi bi-graph-up-arrow"></i></div>
+            <h5 class="fw-bold">Instant +4 / -1 Analytics</h5>
+            <p class="small text-muted mb-0">Subject-wise score breakdown, accuracy %, and detailed explanations.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="bio-card p-4">
+            <div class="icon-tile-3d mb-3"><i class="bi bi-stopwatch"></i></div>
+            <h5 class="fw-bold">Real Exam Timer</h5>
+            <p class="small text-muted mb-0">180-minute countdown, Question Palette, and Mark for Review practice.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="bio-card p-4">
+            <div class="icon-tile-3d mb-3"><i class="bi bi-diagram-3"></i></div>
+            <h5 class="fw-bold">Interactive Biology Visuals</h5>
+            <p class="small text-muted mb-0">Visualize DNA, cells, and molecules to strengthen NCERT retention.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- F, G, H. FACULTY, RESULTS & TESTIMONIALS -->
+  <!-- 4. BIOEAZY YOUTUBE SECTION (CLASS 11 & CLASS 12 CHAPTER-WISE) -->
+  <section class="section-pad bg-white" id="sec-home-youtube">
+    <div class="container-xl">
+      <div class="text-center mb-4">
+        <span class="section-badge">BioEazy YouTube</span>
+        <h2 class="fw-bold mb-2">Class &amp; Chapter-Wise Video Lectures</h2>
+        <p class="lead mx-auto mb-3" style="max-width:640px;">Watch NCERT Biology chapter explanations organized for Class 11 &amp; Class 12.</p>
+      </div>
+
+      <div class="filter-pills mb-4" id="homeYtTabs">
+        <button type="button" class="filter-pill active" data-hyt="class-11">Class 11 Biology</button>
+        <button type="button" class="filter-pill" data-hyt="class-12">Class 12 Biology</button>
+      </div>
+
+      <?php foreach ($ytData['classes'] ?? [] as $idx => $cls): ?>
+        <div class="row g-4 reveal-grid home-yt-panel <?= $idx === 0 ? '' : 'hidden' ?>" data-hyt-panel="<?= htmlspecialchars($cls['id']) ?>">
+          <?php foreach (array_slice($cls['chapters'] ?? [], 0, 3) as $ch): ?>
+            <div class="col-md-4">
+              <div class="bio-card p-3 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="rounded-3 mb-3 p-4 text-white d-flex flex-column align-items-center justify-content-center" style="background:linear-gradient(135deg,#123C32,#16845B); min-height:150px;">
+                    <i class="bi bi-play-circle-fill fs-1 mb-2" style="color:var(--bio-gold);"></i>
+                    <span class="badge bg-white text-dark"><?= htmlspecialchars($cls['label']) ?> · <?= htmlspecialchars($ch['chapterNo']) ?></span>
+                  </div>
+                  <span class="badge mb-2" style="background:var(--bio-mint); color:var(--bio-deep);"><?= htmlspecialchars($ch['chapterNo'] . ' · ' . $ch['chapterName']) ?></span>
+                  <h6 class="fw-bold mb-2"><?= htmlspecialchars($ch['title']) ?></h6>
+                </div>
+                <a href="<?= htmlspecialchars($ch['youtubeUrl']) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-outline-emerald btn-sm w-100 fw-semibold mt-2">
+                  <i class="bi bi-youtube text-danger me-1"></i>Watch Video →
+                </a>
+              </div>
+            </div>
+          <?php endforeach; ?>
+        </div>
+      <?php endforeach; ?>
+
+      <div class="text-center mt-4">
+        <a href="youtube" class="btn btn-emerald px-4 fw-semibold">View All Class 11 &amp; 12 Chapters →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SECONDARY SECTIONS: STUDY MATERIAL, COURSES & RESULTS -->
   <section class="section-pad section-mint-soft">
     <div class="container-xl">
       <div class="row g-4 reveal-grid">
-        <div class="col-lg-4">
-          <div class="bio-card p-4 text-center">
-            <div class="faculty-avatar mx-auto mb-3">AT</div>
-            <h5 class="fw-bold mb-1">Dr. Amit Tak</h5>
-            <div class="small fw-semibold mb-2" style="color:var(--bio-emerald);">Founder &amp; Lead Biology Mentor</div>
-            <p class="small text-muted mb-3">10+ years mentoring NEET toppers with NCERT line-by-line precision.</p>
-            <a href="faculty" class="btn btn-outline-emerald btn-sm">Meet All Faculty →</a>
-          </div>
-        </div>
-        <div class="col-lg-4">
-          <div class="bio-card p-4">
-            <span class="section-badge">Results</span>
-            <h5 class="fw-bold mb-3">Top NEET Achievements</h5>
-            <div class="d-flex justify-content-between py-2 border-bottom small"><strong>Ananya Deshmukh</strong><span class="fw-bold" style="color:var(--bio-emerald);">685 / 720 (AIIMS)</span></div>
-            <div class="d-flex justify-content-between py-2 border-bottom small"><strong>Karan Malhotra</strong><span class="fw-bold" style="color:var(--bio-emerald);">670 / 720 (VMMC)</span></div>
-            <div class="d-flex justify-content-between py-2 mb-3 small"><strong>Priya Nair</strong><span class="fw-bold" style="color:var(--bio-emerald);">99.8%ile (CUET)</span></div>
-            <a href="results" class="btn btn-outline-emerald btn-sm w-100">View All Results →</a>
-          </div>
-        </div>
-        <div class="col-lg-4">
-          <div class="bio-card p-4">
-            <span class="section-badge">Testimonials</span>
-            <div id="homeTestimonialCarousel" class="carousel slide" data-bs-ride="carousel">
-              <div class="carousel-inner">
-                <div class="carousel-item active">
-                  <p class="small fst-italic text-muted mb-2">"The DNA visuals and 100 mock tests made Genetics and Physiology crystal clear."</p>
-                  <strong class="small d-block">Riya Sharma</strong><span class="small text-muted">NEET Aspirant</span>
-                </div>
-                <div class="carousel-item">
-                  <p class="small fst-italic text-muted mb-2">"Instant +4/-1 solutions after every Challenger test boosted my Biology score to 350/360."</p>
-                  <strong class="small d-block">Arjun Patel</strong><span class="small text-muted">Class 12 Ranker</span>
-                </div>
-              </div>
+        <div class="col-md-4">
+          <div class="bio-card p-4 d-flex flex-column justify-content-between">
+            <div>
+              <span class="section-badge">Study Material</span>
+              <h4 class="fw-bold mb-2">Free NCERT Notes &amp; PDFs</h4>
+              <p class="small text-muted mb-3">Quick revision sheets, diagram banks, and NCERT summary drills.</p>
             </div>
-            <a href="blog" class="btn btn-outline-emerald btn-sm w-100 mt-4">Read Study Blog →</a>
+            <a href="study-material" class="btn btn-outline-emerald btn-sm w-100">Open Study Material →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bio-card p-4 d-flex flex-column justify-content-between">
+            <div>
+              <span class="section-badge">Courses</span>
+              <h4 class="fw-bold mb-2">NEET &amp; CUET Batches</h4>
+              <p class="small text-muted mb-3">Structured Class 11, Class 12, and NEET Biology preparation courses.</p>
+            </div>
+            <a href="courses" class="btn btn-outline-emerald btn-sm w-100">Explore Courses →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bio-card p-4 d-flex flex-column justify-content-between">
+            <div>
+              <span class="section-badge">Results</span>
+              <h4 class="fw-bold mb-2">360 in NEET Biology</h4>
+              <p class="small text-muted mb-3">Track student achievements and practice accuracy benchmarks.</p>
+            </div>
+            <a href="results" class="btn btn-outline-emerald btn-sm w-100">View Results →</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- I. DARK GREEN ADMISSION CTA -->
+  <!-- 6. DARK GREEN ADMISSION CTA -->
   <section class="cta-dark-section section-pad">
     <div class="container-xl text-center position-relative">
-      <span class="badge mb-3 px-3 py-2" style="background:rgba(217,245,232,0.16); color:var(--bio-mint);">Start Your Medical Journey</span>
-      <h2 class="display-6 fw-bold mb-3">Ready to Score 340+ in NEET Biology?</h2>
+      <span class="badge mb-3 px-3 py-2" style="background:rgba(217,245,232,0.16); color:var(--bio-mint);">NEET Biology Test Series</span>
+      <h2 class="display-6 fw-bold mb-3">Ready to Score 360 in NEET Biology?</h2>
       <p class="opacity-75 mx-auto mb-4" style="max-width:580px;">
-        Join thousands of NEET aspirants practicing 18,000 NCERT-based MCQs and interactive Biology concepts.
+        Start practicing 100 full-length NEET mock tests (18,000 NCERT MCQs) today. Plans start at ₹99.
       </p>
       <div class="d-flex flex-wrap justify-content-center gap-3">
-        <a href="register" class="btn btn-lg fw-semibold px-4" style="background:var(--bio-gold); color:#172B25;">Enroll Free Now →</a>
-        <a href="test-series" class="btn btn-outline-light btn-lg px-4">Explore 100 Mock Tests</a>
+        <a href="test-series" class="btn btn-lg fw-semibold px-4" style="background:var(--bio-gold); color:#172B25;">Explore Test Series →</a>
+        <a href="pricing" class="btn btn-outline-light btn-lg px-4">View Plans (₹99 / ₹209 / ₹459)</a>
       </div>
     </div>
   </section>
 </main>
+<script>
+  document.querySelectorAll('[data-hyt]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var id = btn.getAttribute('data-hyt');
+      document.querySelectorAll('[data-hyt]').forEach(function (b) { b.classList.toggle('active', b === btn); });
+      document.querySelectorAll('[data-hyt-panel]').forEach(function (p) {
+        p.classList.toggle('hidden', p.getAttribute('data-hyt-panel') !== id);
+      });
+    });
+  });
+</script>
 <?php include __DIR__ . '/includes/footer.php'; ?>

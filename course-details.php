@@ -1,10 +1,10 @@
 <?php
 $slug = $_GET['course'] ?? 'sankalp-neet';
 $catalog = [
-  'sankalp-neet' => ['title' => 'Sankalp NEET 2027 Complete Biology', 'cat' => 'NEET UG', 'inst' => 'Dr. Amit Tak', 'test' => 'test/challenger-test-1', 'desc' => 'Complete Class 11 & 12 Biology syllabus with interactive molecular models, NCERT line-by-line notes, and 100 full-length mock tests.'],
-  'cuet-biology-mastery' => ['title' => 'CUET UG Biology NCERT Mastery', 'cat' => 'CUET Biology', 'inst' => 'Dr. Amit Tak', 'test' => 'test/statement-based-1', 'desc' => 'Focused CUET domain preparation covering Assertion-Reason, Statement-Based, and NCERT Diagram MCQs.'],
-  'class-11-foundation' => ['title' => 'Class 11 Biology (Boards + NEET)', 'cat' => 'Class 11', 'inst' => 'Prof. Neha Verma', 'test' => 'test/11th-master-test-1', 'desc' => 'Build rock-solid fundamentals across Diversity in Living World, Cell Biology, Plant Physiology & Human Physiology.'],
-  'class-12-rankers' => ['title' => 'Class 12 Biology (Genetics & Biotech)', 'cat' => 'Class 12', 'inst' => 'Dr. Amit Tak', 'test' => 'test/12th-master-test-1', 'desc' => 'Master Reproduction, Genetics, Molecular Inheritance, Biotechnology & Ecology for Boards + NEET.'],
+  'sankalp-neet' => ['title' => '360 in NEET Biology + Full Mock Batch', 'cat' => 'NEET UG', 'inst' => 'BioEazy Academic Team', 'test' => 'test/challenger-test-1', 'desc' => 'Complete Class 11 & 12 Biology syllabus with interactive molecular models, NCERT line-by-line notes, and 100 full-length mock tests.'],
+  'cuet-biology-mastery' => ['title' => 'CUET UG Biology NCERT Mastery', 'cat' => 'CUET Biology', 'inst' => 'BioEazy Academic Team', 'test' => 'test/statement-based-1', 'desc' => 'Focused CUET domain preparation covering Assertion-Reason, Statement-Based, and NCERT Diagram MCQs.'],
+  'class-11-foundation' => ['title' => 'Class 11 Biology (Boards + NEET)', 'cat' => 'Class 11', 'inst' => 'BioEazy Academic Team', 'test' => 'test/11th-master-test-1', 'desc' => 'Build rock-solid fundamentals across Diversity in Living World, Cell Biology, Plant Physiology & Human Physiology.'],
+  'class-12-rankers' => ['title' => 'Class 12 Biology (Genetics & Biotech)', 'cat' => 'Class 12', 'inst' => 'BioEazy Academic Team', 'test' => 'test/12th-master-test-1', 'desc' => 'Master Reproduction, Genetics, Molecular Inheritance, Biotechnology & Ecology for Boards + NEET.'],
 ];
 $course = $catalog[$slug] ?? $catalog['sankalp-neet'];
 $pageTitle = $course['title'] . ' — BioEazy';

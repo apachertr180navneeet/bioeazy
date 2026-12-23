@@ -13,7 +13,7 @@ include __DIR__ . '/includes/header.php';
       <div class="row g-4 reveal-grid">
         <?php
         $posts = [
-          ['slug' => 'ncert-line-by-line-strategy', 'tag' => 'NEET Strategy', 'date' => 'Dec 2026', 'title' => 'How to Read NCERT Biology Line-by-Line for 350+ Marks', 'excerpt' => 'A practical 3-pass system for mastering diagrams, summary tables, and hidden NCERT lines.'],
+          ['slug' => 'ncert-line-by-line-strategy', 'tag' => 'NEET Strategy', 'date' => 'Dec 2026', 'title' => 'How to Read NCERT Biology Line-by-Line for 360 in NEET Biology', 'excerpt' => 'A practical 3-pass system for mastering diagrams, summary tables, and hidden NCERT lines.'],
           ['slug' => 'assertion-reasoning-tricks', 'tag' => 'Exam Technique', 'date' => 'Dec 2026', 'title' => 'Cracking Assertion-Reasoning & Statement-Based MCQs', 'excerpt' => 'Learn the exact logical test to distinguish Option A vs Option B under exam pressure.'],
           ['slug' => 'last-90-days-mock-plan', 'tag' => 'Study Plan', 'date' => 'Dec 2026', 'title' => 'How to Schedule 100 BioEazy Mock Tests Before NEET', 'excerpt' => 'Balance Challenger chapter tests, 11th/12th Master tests, and Mega full-syllabus papers.'],
         ];

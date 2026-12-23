@@ -1,0 +1,87 @@
+{
+  "channelUrl": "https://www.youtube.com/@bioeazy",
+  "classes": [
+    {
+      "id": "class-11",
+      "label": "Class 11 Biology",
+      "chapters": [
+        {
+          "chapterNo": "Ch 1",
+          "chapterName": "The Living World",
+          "title": "The Living World — NCERT Line-by-Line & PYQs",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=The+Living+World"
+        },
+        {
+          "chapterNo": "Ch 2",
+          "chapterName": "Biological Classification",
+          "title": "Biological Classification — Five Kingdoms & Tricks",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Biological+Classification"
+        },
+        {
+          "chapterNo": "Ch 8",
+          "chapterName": "Cell: The Unit of Life",
+          "title": "Cell Organelles, Ribosomes & NCERT Diagrams",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Cell+The+Unit+of+Life"
+        },
+        {
+          "chapterNo": "Ch 13",
+          "chapterName": "Photosynthesis in Higher Plants",
+          "title": "C3 vs C4 Pathway, Light Reaction & Chemiosmosis",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Photosynthesis"
+        },
+        {
+          "chapterNo": "Ch 17",
+          "chapterName": "Breathing and Exchange of Gases",
+          "title": "Human Physiology: Oxygen Dissociation Curve & Volumes",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Breathing+Exchange+Gases"
+        }
+      ]
+    },
+    {
+      "id": "class-12",
+      "label": "Class 12 Biology",
+      "chapters": [
+        {
+          "chapterNo": "Ch 2",
+          "chapterName": "Sexual Reproduction in Flowering Plants",
+          "title": "Pollen, Embryo Sac & Double Fertilization",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Sexual+Reproduction+Flowering+Plants"
+        },
+        {
+          "chapterNo": "Ch 3",
+          "chapterName": "Human Reproduction",
+          "title": "Gametogenesis, Menstrual Cycle & Hormonal Control",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Human+Reproduction"
+        },
+        {
+          "chapterNo": "Ch 5",
+          "chapterName": "Principles of Inheritance and Variation",
+          "title": "Mendelian Genetics, Linkage & Pedigree Analysis",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Principles+of+Inheritance"
+        },
+        {
+          "chapterNo": "Ch 6",
+          "chapterName": "Molecular Basis of Inheritance",
+          "title": "DNA Replication, Transcription, Lac Operon & Genetic Code",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Molecular+Basis+of+Inheritance"
+        },
+        {
+          "chapterNo": "Ch 11",
+          "chapterName": "Biotechnology: Principles and Processes",
+          "title": "Restriction Enzymes, pBR322 Vector & PCR Steps",
+          "videoId": "",
+          "youtubeUrl": "https://www.youtube.com/@bioeazy/search?query=Biotechnology"
+        }
+      ]
+    }
+  ]
+}

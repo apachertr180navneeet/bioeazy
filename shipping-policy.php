@@ -18,7 +18,7 @@ include __DIR__ . '/includes/header.php';
         <p class="mb-0">Upon successful payment confirmation through our payment gateway, access to your enrolled course or mock test series is activated <strong>instantly (within 5–15 minutes)</strong> on your BioEazy Student Dashboard and confirmed via your registered email.</p>
 
         <h5 class="fw-bold mt-2">3. Delivery Issues &amp; Support</h5>
-        <p class="mb-0">If your digital access is not unlocked within 1 hour of payment, please write to <a href="mailto:support@bioeazy.edu.in">support@bioeazy.edu.in</a> with your payment reference ID or submit a ticket on our <a href="contact">Contact Page</a>.</p>
+        <p class="mb-0">If your digital access is not unlocked within 1 hour of payment, please write to <a href="mailto:bioeazy2020@gmail.com">bioeazy2020@gmail.com</a> with your payment reference ID or submit a ticket on our <a href="contact">Contact Page</a>.</p>
       </div>
     </div>
   </section>
